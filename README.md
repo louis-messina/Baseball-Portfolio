@@ -10,5 +10,5 @@ Independent research on 2027 Marlins pitching depth and 40-man roster decisions,
 - **[2027 Pitching Depth Planner](Marlins-2027-Pitching-Depth-Planner-10-29-26.xlsx)** (Excel, Oct 29, 2026)
   The companion decision workbook: roster data, relief options, Rule 5 and non-tender analysis, and the models behind the reports.
 
-- **[Baseball Python Refresher](https://github.com/messinalouis9-gif/Baseball-python-refresher)**
+- **[Baseball Python Refresher](https://github.com/louis-messina/Baseball-python-refresher)**
   A beginner's guide and 84-step Python cheat sheet using public Baseball Savant data.
